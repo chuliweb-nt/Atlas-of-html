@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas of HTML</title>
+<!-- inside <head>, after <title> -->
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body>
+
+<header id="top">
+  <h1>Atlas of HTML</h1>
+  <p>A guide to HTML tags and their functions</p>
+  <p>Group members:<br>1) Feyiza<br>2) Martha<br>3) Hibist<br>
+  4) Abraham<br>5) Tsiye<br>6) Bamlak</p>
+</header>
+
+<nav aria-label="Contents">
+  <h2>Contents</h2>
+  <ol>
+    <li><a href="#ch1">Introduction</a></li>
+    <li><a href="#ch2">Headings</a></li>
+    <li><a href="#ch3">Text formatting</a></li>
+    <li><a href="#ch4">Lists</a></li>
+    <li><a href="#ch5">Links</a></li>
+    <li><a href="#ch6">Images</a></li>
+    <li><a href="#ch7">Audio and video</a></li>
+    <li><a href="#ch8">Tables</a></li>
+    <li><a href="#ch9">Forms</a></li>
+    <li><a href="#ch10">Semantic tags</a></li>
+    <li><a href="#ch11">Quotes and code</a></li>
+    <li><a href="#ch12">Details and summary</a></li>
+    <li><a href="#ch13">Entities and comments</a></li>
+    <li><a href="#ch14">Attributes</a></li>
+    <li><a href="#references">References</a></li>
+  </ol>
+</nav>
+<main>
+<section id="ch1">
+  <h2>1) Introduction</h2>
+  <p>HTML (HyperText Markup Language) gives structure to web pages. It is a markup language, not a programming language.</p>
+  <p><code>DOCTYPE</code> declares HTML5, <code>html</code> is the root, <code>head</code> holds page information, <code>title</code> is the tab text and <code>body</code> is the visible content.</p>
+</section>
+<section id="ch2">
+  <h2>2) Headings</h2>
+  <p>Headings run from <code>h1</code> (most important) to <code>h6</code>.</p>
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+</section>
+<section id="ch3">
+  <h2>3) Text formatting</h2>
+  <p>The <code>p</code> tag makes a paragraph. <code>br</code> breaks a line and <code>hr</code> draws a line.</p>
+  <p>First line<br>Second line</p>
+  <hr>
+  <p><b>Bold</b>, <strong>strong</strong>, <i>italic</i>, <em>emphasis</em></p>
+  <p><u>underline</u>, <mark>mark</mark>, <small>small</small></p>
+  <p><del>Deleted</del>, <ins>inserted</ins></p>
+  <p>H<sub>2</sub>O and 10<sup>2</sup></p>
+</section>
+<section id="ch4">
+  <h2>4) Lists</h2>
+  <p><code>ul</code> makes bullets, <code>ol</code> makes numbers, <code>dl</code> describes terms. Each item uses <code>li</code> (or <code>dt</code> and <code>dd</code>).</p>
+  <ul>
+    <li>Books</li>
+    <li>Phones</li>
+  </ul>
+  <ol>
+    <li>Open an editor.</li>
+    <li>Write HTML.</li>
+  </ol>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Structure of a website.</dd>
+  </dl>
+  <ul>
+    <li>School supplies
+      <ul><li>Books</li><li>Pens</li></ul>
+    </li>
+  </ul>
+</section>
+<section id="ch5">
+  <h2>5) Links</h2>
+  <p>The <code>a</code> tag makes a link. The <code>href</code> attribute holds the address.</p>
+  <p><a href="https://developer.mozilla.org/">MDN Web Docs</a> | <a href="#top">Back to top</a></p>
+</section>
+<section id="ch6">
+  <h2>6) Images</h2>
+  <p>The <code>img</code> tag shows an image. <code>src</code> is the file, <code>alt</code> is the text description.</p>
+  <figure>
+    <img src="images.jpg" alt="Example image" width="250">
+    <figcaption>Figure 1: An image with a caption.</figcaption>
+  </figure>
+</section>
+<section id="ch7">
+  <h2>7) Audio and video</h2>
+  <p>The <code>controls</code> attribute shows play and volume buttons.</p>
+  <audio controls>
+    <source src="Diamonds.m4a" type="audio/mp4">
+    Audio is not supported.
+  </audio>
+  <video width="400" controls>
+    <source src="videos.mp4" type="video/mp4">
+    Video is not supported.
+  </video>
+</section>
+<section id="ch8">
+  <h2>8) Tables</h2>
+  <p>Tags: <code>table</code>, <code>tr</code> (row), <code>th</code> (heading), <code>td</code> (cell), <code>caption</code>. The <code>colspan</code> attribute joins columns.</p>
+  <table border="1">
+    <caption>Group members</caption>
+    <tr><th>No.</th><th>Name</th></tr>
+    <tr><td>1</td><td>Feyiza</td></tr>
+    <tr><td>2</td><td>Martha</td></tr>
+    <tr><td>3</td><td>Hibist</td></tr>
+    <tr><td>4</td><td>Abraham</td></tr>
+    <tr><td>5</td><td>Tsiye</td></tr>
+    <tr><td>6</td><td>Bamlak</td></tr>
+  </table>
+  <br>
+  <table border="1">
+    <tr><th colspan="2">Student information</th></tr>
+    <tr><td>Name</td><td>Abraham</td></tr>
+    <tr><td>Subject</td><td>HTML</td></tr>
+  </table>
+</section>
+<section id="ch9">
+  <h2>9) Forms</h2>
+  <p>A <code>form</code> collects user input. Each <code>label</code> is linked to its field by <code>for</code> and <code>id</code>.</p>
+  <form>
+    <p><label for="name">Full name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name"></p>
+
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+    </fieldset>
+    <fieldset>
+      <legend>Interests</legend>
+      <label><input type="checkbox" name="interest" value="reading"> Reading</label>
+      <label><input type="checkbox" name="interest" value="sports"> Sports</label>
+      <label><input type="checkbox" name="interest" value="music"> Music</label>
+    </fieldset>
+    <p><label for="country">Country:</label><br>
+    <select id="country" name="country">
+      <option>Ethiopia</option>
+      <option>Kenya</option>
+      <option>Somalia</option>
+      <option>Sudan</option>
+      <option>Other</option>
+    </select></p>
+    <p><label for="msg">Message:</label><br>
+    <textarea id="msg" name="message" rows="4" cols="30"></textarea></p>
+    <p><input type="submit" value="Submit"> <input type="reset" value="Reset"> <button type="button">Button</button></p>
+  </form>
+
+  <h3>Other input types</h3>
+  <p>number <input type="number"> | time <input type="time"> | color <input type="color"> | range <input type="range"></p>
+  <p>file <input type="file"> | search <input type="search"> | url <input type="url"></p>
+  <p>month <input type="month"> | week <input type="week"> | datetime-local <input type="datetime-local"></p>
+</section>
+<section id="ch10">
+  <h2>10) Semantic tags</h2>
+  <p>Semantic tags describe the role of each part of the page.</p>
+  <p><code>header</code> is the top, <code>nav</code> holds links, <code>main</code> is the main content, <code>section</code> groups related content, <code>article</code> stands alone, <code>aside</code> is side content and <code>footer</code> is the bottom.</p>
+</section>
+<section id="ch11">
+  <h2>11) Quotes and code</h2>
+  <p>Short quote: <q>Practice makes perfect.</q></p>
+  <blockquote>Education helps us gain knowledge.</blockquote>
+  <p><abbr title="HyperText Markup Language">HTML</abbr> is used to create web pages.</p>
+  <p>Code: <code>print("Hello")</code> | Keys: <kbd>Ctrl</kbd> + <kbd>C</kbd> | Output: <samp>Hello</samp> | Variable: <var>x</var> = 10</p>
+</section>
+<section id="ch12">
+  <h2>12) Details and summary</h2>
+  <details>
+    <summary>What is HTML?</summary>
+    <p>A markup language for web pages.</p>
+  </details>
+</section>
+<section id="ch13">
+  <h2>13) Entities and comments</h2>
+  <p>Entities display special characters. A comment is not shown in the browser.</p>
+  <p>&lt; &gt; &amp; &copy; &euro;</p>
+  <!-- This is a comment -->
+</section>
+<section id="ch14">
+  <h2>14) Attributes</h2>
+  <p>Attributes add information to a tag.</p>
+  <p><code>href</code> (link address), <code>src</code> (file), <code>alt</code> (image description), <code>width</code> and <code>height</code> (size), <code>id</code> and <code>class</code> (names), <code>title</code> (hover text), <code>placeholder</code> (hint), <code>required</code>, <code>disabled</code>, <code>readonly</code> (field rules), <code>target</code> (where a link opens).</p>
+  <p title="This is a title attribute">Hover over this text.</p>
+  <p contenteditable="true">You can edit this text.</p>
+  <p>Progress: <progress value="70" max="100">70%</progress> Meter: <meter value="7" min="0" max="10">7</meter></p>
+</section>
+</main>
+
+<footer>
+  <h2>Conclusion</h2>
+  <p>HTML gives every web page its structure.</p>
+
+  <section id="references">
+    <h2>References</h2>
+    <ol>
+      <li>Mozilla Developer Network. <em>HTML: HyperText Markup Language</em>. https://developer.mozilla.org/en-US/docs/Web/HTML</li>
+      <li>WHATWG. <em>HTML Living Standard</em>. https://html.spec.whatwg.org/</li>
+      <li>W3C. <em>Markup Validation Service</em>. https://validator.w3.org/</li>
+      <li>W3Schools. <em>HTML Tutorial</em>. https://www.w3schools.com/html/</li>
+    </ol>
+  </section>
+
+  
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
